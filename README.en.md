@@ -28,6 +28,7 @@ The QR code of the address is [on the website](https://agressiveruiner.github.io
 <tr><td><a href="https://github.com/AgressiveRuiner/nekodrop-bar"><img src="assets/nekodrop-bar.svg" width="230" alt="nekodrop-bar"></a></td><td>A cat on the WinRust taskbar: opens nekodrop, sends files and turns AirDrop on for five minutes.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/leveler"><img src="assets/leveler.svg" width="230" alt="Leveler"></a></td><td>Keeps the volume even: raises quiet sound and lowers loud sound. One file, no driver and no administrator rights.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/winrust-clay"><img src="assets/winrust-clay-en.svg" width="230" alt="Clay"></a></td><td>A dark theme for WinRust: near-black background, grey panels, terracotta accent.</td></tr>
+<tr><td><a href="https://github.com/AgressiveRuiner/telegram-clay"><img src="assets/telegram-clay-en.svg" width="230" alt="Clay TG"></a></td><td>A dark theme for Telegram on the desktop, in the same colours as the WinRust theme.</td></tr>
 </table>
 
 Found a bug or missing a feature? Write in the Issues section of the project.

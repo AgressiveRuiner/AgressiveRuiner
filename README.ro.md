@@ -28,6 +28,7 @@ Codul QR al adresei este [pe site](https://agressiveruiner.github.io/me/?lang=ro
 <tr><td><a href="https://github.com/AgressiveRuiner/nekodrop-bar"><img src="assets/nekodrop-bar.svg" width="230" alt="nekodrop-bar"></a></td><td>O pisică pe bara WinRust: deschide nekodrop, trimite fișiere și pornește AirDrop pentru cinci minute.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/leveler"><img src="assets/leveler.svg" width="230" alt="Leveler"></a></td><td>Menține volumul constant: ridică sunetul slab și îl coboară pe cel puternic. Un singur fișier, fără driver și fără drepturi de administrator.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/winrust-clay"><img src="assets/winrust-clay-ro.svg" width="230" alt="Argilă"></a></td><td>O temă întunecată pentru WinRust: fundal aproape negru, panouri gri, accent teracotă.</td></tr>
+<tr><td><a href="https://github.com/AgressiveRuiner/telegram-clay"><img src="assets/telegram-clay-ro.svg" width="230" alt="Argilă TG"></a></td><td>O temă întunecată pentru Telegram pe calculator, în aceleași culori ca tema WinRust.</td></tr>
 </table>
 
 Ați găsit o eroare sau lipsește o funcție? Scrieți în secțiunea Issues a proiectului.
