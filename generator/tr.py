@@ -41,3 +41,6 @@ T.update({
 'scan':('Наведите камеру, и этот сайт откроется в телефоне.','Point your camera here to open this site on your phone.','Îndreptați camera aici ca să deschideți site-ul pe telefon.'),
 'about':T['intro'],
 })
+T.update({
+'leveler':('Держит ровную громкость: тихое делает громче, громкое тише. Один файл, без драйвера и прав администратора.','Keeps the volume even: raises quiet sound and lowers loud sound. One file, no driver and no administrator rights.','Menține volumul constant: ridică sunetul slab și îl coboară pe cel puternic. Un singur fișier, fără driver și fără drepturi de administrator.'),
+})

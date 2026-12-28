@@ -29,6 +29,7 @@ QR-код адреса есть [на сайте](https://agressiveruiner.github
 <tr><td><a href="https://agressiveruiner.github.io/"><img src="assets/dmx-master.svg" width="230" alt="DMX Master"></a></td><td>Помощник светотехника в телефоне: раздаёт DMX-адреса и считает нагрузку по фазам. Работает без интернета.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/captive-auto"><img src="assets/captive-auto.svg" width="230" alt="captive-auto"></a></td><td>Сам проходит страницу входа в Wi-Fi гостиниц и кафе. Только в тех сетях, которые вы разрешили.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/nekodrop-bar"><img src="assets/nekodrop-bar.svg" width="230" alt="nekodrop-bar"></a></td><td>Кот на панели WinRust: открывает nekodrop, отправляет файлы и включает AirDrop на пять минут.</td></tr>
+<tr><td><a href="https://github.com/AgressiveRuiner/leveler"><img src="assets/leveler.svg" width="230" alt="Leveler"></a></td><td>Держит ровную громкость: тихое делает громче, громкое тише. Один файл, без драйвера и прав администратора.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/winrust-clay"><img src="assets/winrust-clay.svg" width="230" alt="Глина"></a></td><td>Тёмная тема для WinRust: почти чёрный фон, серые панели, терракотовый акцент.</td></tr>
 </table>
 

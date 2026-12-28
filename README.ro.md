@@ -26,6 +26,7 @@ Codul QR al adresei este [pe site](https://agressiveruiner.github.io/me/?lang=ro
 <tr><td><a href="https://agressiveruiner.github.io/"><img src="assets/dmx-master.svg" width="230" alt="DMX Master"></a></td><td>Ajutorul tehnicianului de lumini, pe telefon: atribuie adrese DMX și calculează sarcina pe faze. Funcționează fără internet.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/captive-auto"><img src="assets/captive-auto.svg" width="230" alt="captive-auto"></a></td><td>Trece singur de pagina de conectare Wi-Fi din hoteluri și cafenele. Doar în rețelele permise de voi.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/nekodrop-bar"><img src="assets/nekodrop-bar.svg" width="230" alt="nekodrop-bar"></a></td><td>O pisică pe bara WinRust: deschide nekodrop, trimite fișiere și pornește AirDrop pentru cinci minute.</td></tr>
+<tr><td><a href="https://github.com/AgressiveRuiner/leveler"><img src="assets/leveler.svg" width="230" alt="Leveler"></a></td><td>Menține volumul constant: ridică sunetul slab și îl coboară pe cel puternic. Un singur fișier, fără driver și fără drepturi de administrator.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/winrust-clay"><img src="assets/winrust-clay-ro.svg" width="230" alt="Argilă"></a></td><td>O temă întunecată pentru WinRust: fundal aproape negru, panouri gri, accent teracotă.</td></tr>
 </table>
 
