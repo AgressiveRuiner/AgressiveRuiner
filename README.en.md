@@ -26,6 +26,7 @@ The QR code of the address is [on the website](https://agressiveruiner.github.io
 <tr><td><a href="https://agressiveruiner.github.io/"><img src="assets/dmx-master.svg" width="230" alt="DMX Master"></a></td><td>A lighting technician’s helper on the phone: assigns DMX addresses and works out the load per phase. Works offline.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/captive-auto"><img src="assets/captive-auto.svg" width="230" alt="captive-auto"></a></td><td>Gets through hotel and cafe Wi-Fi login pages for you. Only on networks you have allowed.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/nekodrop-bar"><img src="assets/nekodrop-bar.svg" width="230" alt="nekodrop-bar"></a></td><td>A cat on the WinRust taskbar: opens nekodrop, sends files and turns AirDrop on for five minutes.</td></tr>
+<tr><td><a href="https://github.com/AgressiveRuiner/winrust-clay"><img src="assets/winrust-clay-en.svg" width="230" alt="Clay"></a></td><td>A dark theme for WinRust: near-black background, grey panels, terracotta accent.</td></tr>
 </table>
 
 Found a bug or missing a feature? Write in the Issues section of the project.
