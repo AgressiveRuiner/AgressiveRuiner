@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgressiveRuiner</title>
+<meta name="description" content="{{t:desc}}">
+<meta name="theme-color" content="#191919">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="AgressiveRuiner">
+<meta property="og:description" content="{{t:desc}}">
+<meta property="og:url" content="{{URL}}">
+<meta property="og:image" content="{{URL}}qr.png">
+<link rel="canonical" href="{{URL}}">
+<link rel="icon" href="qr.svg">
+<link rel="preload" href="onest.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Onest;src:url(onest.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--bg:#191919;--panel:#222;--hover:#2a2a2a;--line:#303030;--on:#404040;--text:#efefef;--dim:#9c9c9c;--clay:#d97757;--said:#1c2b1f}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 1.0625rem/1.6 Onest,"Segoe UI",system-ui,sans-serif;color:var(--text);background:var(--bg);display:grid;grid-template-columns:16rem minmax(0,1fr) 24rem;min-height:100vh}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--clay);outline-offset:2px}
+.side,.scan{position:sticky;top:0;height:100vh;padding:1.25rem .75rem;overflow:auto}
+.side{background:#1e1e1e;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:1.75rem}
+h1{font-size:1.1875rem;font-weight:600;line-height:1.3;padding:.4rem .75rem 0}
+nav a{display:flex;gap:.75rem;align-items:center;padding:.5rem .75rem;border-radius:.6rem;text-decoration:none}
+nav a:hover{background:var(--hover)}
+.ic{width:1.35rem;height:1.35rem;flex:none}
+.lang{margin-top:auto;display:flex;background:var(--bg);border-radius:.7rem;padding:.2rem}
+.lang button{flex:1;border:0;background:none;color:var(--dim);border-radius:.55rem;padding:.5rem .3rem;font-size:.9375rem}
+.lang button:hover{color:var(--text)}
+.lang [aria-pressed=true]{background:var(--on);color:var(--text)}
+main{grid-column:2;grid-row:1;max-width:46rem;width:100%;margin:0 auto;padding:3rem 2rem 5rem}
+section{scroll-margin-top:2rem}
+section+section{margin-top:3.25rem}
+h2{font-size:1.0625rem;font-weight:400;line-height:1.5;width:fit-content;max-width:85%;margin:0 0 1.5rem auto;background:var(--said);border-radius:1rem;padding:.8rem 1.2rem}
+main p+p{margin-top:1rem}
+.box{background:var(--panel);border-radius:1rem}
+ul{list-style:none;padding:.4rem}
+li a{display:flex;gap:1rem;padding:.9rem 1rem;border-radius:.75rem;text-decoration:none}
+li a:hover{background:var(--hover)}
+li .ic{color:var(--clay);margin-top:.15rem;width:1.5rem;height:1.5rem}
+li b{display:block;font-weight:600}
+li small{display:block;font-size:.9375rem;color:var(--dim)}
+.need{font-weight:600}
+.pay{margin-top:1.5rem;padding:1.25rem;display:flex;gap:1.5rem;align-items:center}
+.pay svg{width:10rem;flex:none;display:block}
+.pay code{display:block;font:500 1rem/1.5 ui-monospace,"Cascadia Mono",Consolas,monospace;overflow-wrap:anywhere;user-select:all;margin-bottom:1rem}
+.btn{display:inline-block;border:1px solid var(--on);background:none;border-radius:.7rem;padding:.6rem 1rem;line-height:1.4;text-decoration:none}
+.btn:hover{background:var(--hover)}
+.clay{background:var(--clay);border-color:var(--clay);color:#191919;font-weight:600}
+.clay:hover{background:#e38a6c}
+.scan{grid-column:3;grid-row:1;border-left:1px solid var(--line);padding:1.5rem;display:flex;flex-direction:column;justify-content:center;gap:1.25rem}
+.scan svg{display:block;width:100%}
+.scan p{color:var(--dim)}
+.do{display:flex;flex-wrap:wrap;gap:.6rem}
+@media(max-width:1180px){body{grid-template-columns:15rem minmax(0,1fr)}.scan{grid-column:2;grid-row:1;position:static;height:auto;border:0;flex-direction:row;align-items:center;justify-content:flex-start;max-width:46rem;width:100%;margin:0 auto;padding:2.5rem 2rem 0}.scan svg{width:15rem;flex:none}main{grid-row:2}.side{grid-row:1/3}}
+@media(max-width:760px){body{display:block}.side{position:static;height:auto;border:0;border-bottom:1px solid var(--line);flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem;padding:.75rem 1rem}.side nav{display:none}h1{padding:0}.lang{margin:0 0 0 auto}.lang button{padding:.65rem .7rem;line-height:1.1}.scan{flex-direction:column;align-items:stretch;padding:1.25rem 1rem 0}.scan svg{width:min(100%,24rem);margin:0 auto}main{padding:2.5rem 1rem 4rem}.pay{flex-direction:column;align-items:flex-start}.pay svg{width:12rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="side">
+<h1>AgressiveRuiner</h1>
+<nav>
+<a href="https://github.com/AgressiveRuiner"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7 3 12l5 5M16 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i="gh">{{t:gh}}</span></a>
+<a href="#apps"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span data-i="apps">{{t:apps}}</span></a>
+<a href="#support"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15.200 4 9.300A4.300 4.300 0 0 1 12 7a4.300 4.300 0 0 1 8 2.300C20 15.200 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span data-i="give">{{t:give}}</span></a>
+</nav>
+<div class="lang" role="group" aria-label="{{t:lang}}" data-a="lang"><button type="button" lang="ru" title="Русский">RU</button><button type="button" lang="en" title="English">EN</button><button type="button" lang="ro" title="Română">RO</button></div>
+</header>
+<aside class="scan">
+{{QR}}
+<div>
+<p data-i="scan">{{t:scan}}</p>
+<div class="do" style="margin-top:1rem"><button type="button" class="btn clay" id="share" data-i="share">{{t:share}}</button><a class="btn" href="qr.png" download="AgressiveRuiner-QR.png" data-i="dl">{{t:dl}}</a></div>
+</div>
+</aside>
+<main>
+<section>
+<h2 data-i="q1">{{t:q1}}</h2>
+<p data-i="desc">{{t:desc}}</p>
+<p data-i="about">{{t:about}}</p>
+</section>
+<section id="apps">
+<h2 data-i="q2">{{t:q2}}</h2>
+<ul class="box">{{APPS}}</ul>
+</section>
+<section id="support">
+<h2 data-i="q3">{{t:q3}}</h2>
+<p class="need" data-i="need">{{t:need}}</p>
+<p data-i="usdt">{{t:usdt}}</p>
+<div class="box pay">{{TRONQR}}<div><code id="tron">{{TRON}}</code><button type="button" class="btn" id="copy" data-i="copy">{{t:copy}}</button></div></div>
+</section>
+</main>
+<script>
+const I={{I18N}};
+let L;
+function setLang(l){
+  L=I[l];document.documentElement.lang=l;
+  document.querySelectorAll('[data-i]').forEach(e=>e.textContent=L[e.dataset.i]);
+  document.querySelectorAll('[data-a]').forEach(e=>e.setAttribute('aria-label',L[e.dataset.a]));
+  document.querySelectorAll('.lang button').forEach(e=>e.setAttribute('aria-pressed',e.lang===l));
+  document.querySelector('meta[name=description]').content=L.desc;
+}
+let saved;try{saved=localStorage.getItem('me-lang')}catch{}
+setLang([new URLSearchParams(location.search).get('lang'),saved,...navigator.languages.map(x=>x.slice(0,2).toLowerCase())].find(x=>Object.hasOwn(I,x))||'en');
+document.querySelectorAll('.lang button').forEach(e=>e.addEventListener('click',()=>{
+  setLang(e.lang);try{localStorage.setItem('me-lang',e.lang)}catch{}
+  const q=new URL(location);q.searchParams.delete('lang');history.replaceState(null,'',q);
+}));
+const b=document.getElementById('share'),u='{{URL}}';
+b.addEventListener('click',async()=>{
+  if(navigator.share){try{await navigator.share({title:'AgressiveRuiner',url:u})}catch{}return}
+  try{await navigator.clipboard.writeText(u);b.textContent=L.copied}catch{b.textContent=u}
+});
+const c=document.getElementById('copy'),t=document.getElementById('tron');
+c.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(t.textContent);c.textContent=L.copiedA}
+  catch{getSelection().selectAllChildren(t);c.textContent=L.sel}
+});
+</script>
+</body>
+</html>
