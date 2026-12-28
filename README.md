@@ -1,0 +1,15 @@
+<a href="https://agressiveruiner.github.io/me/"><img src="assets/banner.svg" width="100%" alt="AgressiveRuiner. Маленькие программы для Windows на Rust и помощник для работы со сценическим светом. QR-код ведёт на сайт-визитку"></a>
+
+Делаю программы, которые убирают мелкие неудобства: ищут скопированное, исправляют раскладку, сами проходят вход в гостиничный Wi-Fi.
+
+**[Сайт-визитка](https://agressiveruiner.github.io/me/)** откроется и по QR-коду с картинки.
+
+<table>
+<tr><td><a href="https://github.com/AgressiveRuiner/clipcopilot"><img src="assets/clipcopilot.svg" width="230" alt="ClipCopilot"></a></td><td>Журнал буфера обмена по Win+V. Помнит 200 записей, ищет, исправляет раскладку и обменивается текстом с iPhone.</td></tr>
+<tr><td><a href="https://github.com/AgressiveRuiner/textcopilot"><img src="assets/textcopilot.svg" width="230" alt="TextCopilot"></a></td><td>Исправляет выделенный текст и переводит с английского на русский и румынский по Ctrl+Shift+Y.</td></tr>
+<tr><td><a href="https://agressiveruiner.github.io/"><img src="assets/dmx-master.svg" width="230" alt="DMX Master"></a></td><td>Помощник светотехника в телефоне: раздаёт DMX-адреса и считает нагрузку по фазам. Работает без интернета.</td></tr>
+<tr><td><a href="https://github.com/AgressiveRuiner/captive-auto"><img src="assets/captive-auto.svg" width="230" alt="captive-auto"></a></td><td>Сам проходит страницу входа в Wi-Fi гостиниц и кафе. Только в тех сетях, которые вы разрешили.</td></tr>
+<tr><td><a href="https://github.com/AgressiveRuiner/nekodrop-bar"><img src="assets/nekodrop-bar.svg" width="230" alt="nekodrop-bar"></a></td><td>Кот на панели WinRust: открывает nekodrop, отправляет файлы и включает AirDrop на пять минут.</td></tr>
+</table>
+
+Нашли ошибку или не хватает функции? Напишите в разделе Issues нужного проекта.
