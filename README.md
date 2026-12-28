@@ -12,4 +12,14 @@
 <tr><td><a href="https://github.com/AgressiveRuiner/nekodrop-bar"><img src="assets/nekodrop-bar.svg" width="230" alt="nekodrop-bar"></a></td><td>Кот на панели WinRust: открывает nekodrop, отправляет файлы и включает AirDrop на пять минут.</td></tr>
 </table>
 
+## Поддержать
+
+Принимаю **USDT** в сети **TRON (TRC-20)**. Отправляйте только через эту сеть: перевод нельзя отменить.
+
+```
+THxgdxjkn5TATXSSLjK8nCC6neEKLjvKNB
+```
+
+QR-код адреса есть [на сайте](https://agressiveruiner.github.io/me/#support).
+
 Нашли ошибку или не хватает функции? Напишите в разделе Issues нужного проекта.
