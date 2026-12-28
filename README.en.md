@@ -1,0 +1,31 @@
+<p><a href="https://github.com/AgressiveRuiner/AgressiveRuiner/blob/main/README.md">Русский</a> | <b>English</b> | <a href="https://github.com/AgressiveRuiner/AgressiveRuiner/blob/main/README.ro.md">Română</a></p>
+
+<a href="https://agressiveruiner.github.io/me/?lang=en"><img src="assets/banner-en.svg" width="100%" alt="AgressiveRuiner. Small Windows apps in Rust and a helper for stage lighting work."></a>
+
+I make apps that remove small annoyances: they find what you copied, fix text typed in the wrong keyboard layout and get through hotel Wi-Fi login pages.
+
+[My website](https://agressiveruiner.github.io/me/?lang=en) also opens from the QR code in the picture.
+
+## Support
+
+**I need your support. If my apps have been useful to you, any amount helps.**
+
+I accept USDT on the TRON network (TRC-20). Send only through this network: transfers cannot be reversed.
+
+```
+THxgdxjkn5TATXSSLjK8nCC6neEKLjvKNB
+```
+
+The QR code of the address is [on the website](https://agressiveruiner.github.io/me/?lang=en#support).
+
+## Apps
+
+<table>
+<tr><td><a href="https://github.com/AgressiveRuiner/clipcopilot"><img src="assets/clipcopilot.svg" width="230" alt="ClipCopilot"></a></td><td>Clipboard history on Win+V. Keeps 200 items, searches them, fixes the keyboard layout and exchanges text with an iPhone.</td></tr>
+<tr><td><a href="https://github.com/AgressiveRuiner/textcopilot"><img src="assets/textcopilot.svg" width="230" alt="TextCopilot"></a></td><td>Corrects selected text and translates English into Russian and Romanian on Ctrl+Shift+Y.</td></tr>
+<tr><td><a href="https://agressiveruiner.github.io/"><img src="assets/dmx-master.svg" width="230" alt="DMX Master"></a></td><td>A lighting technician’s helper on the phone: assigns DMX addresses and works out the load per phase. Works offline.</td></tr>
+<tr><td><a href="https://github.com/AgressiveRuiner/captive-auto"><img src="assets/captive-auto.svg" width="230" alt="captive-auto"></a></td><td>Gets through hotel and cafe Wi-Fi login pages for you. Only on networks you have allowed.</td></tr>
+<tr><td><a href="https://github.com/AgressiveRuiner/nekodrop-bar"><img src="assets/nekodrop-bar.svg" width="230" alt="nekodrop-bar"></a></td><td>A cat on the WinRust taskbar: opens nekodrop, sends files and turns AirDrop on for five minutes.</td></tr>
+</table>
+
+Found a bug or missing a feature? Write in the Issues section of the project.

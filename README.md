@@ -1,8 +1,27 @@
-<a href="https://agressiveruiner.github.io/me/"><img src="assets/banner.svg" width="100%" alt="AgressiveRuiner. Маленькие программы для Windows на Rust и помощник для работы со сценическим светом. QR-код ведёт на сайт-визитку"></a>
+<p><b>Русский</b> | <a href="https://github.com/AgressiveRuiner/AgressiveRuiner/blob/main/README.en.md">English</a> | <a href="https://github.com/AgressiveRuiner/AgressiveRuiner/blob/main/README.ro.md">Română</a></p>
+
+<a href="https://agressiveruiner.github.io/me/"><img src="assets/banner.svg" width="100%" alt="AgressiveRuiner. Маленькие программы для Windows на Rust и помощник для работы со сценическим светом."></a>
 
 Делаю программы, которые убирают мелкие неудобства: ищут скопированное, исправляют раскладку, сами проходят вход в гостиничный Wi-Fi.
 
-**[Сайт-визитка](https://agressiveruiner.github.io/me/)** откроется и по QR-коду с картинки.
+[Сайт-визитка](https://agressiveruiner.github.io/me/) откроется и по QR-коду с картинки.
+
+## Поддержать
+
+**Мне нужна ваша поддержка. Если программы вам пригодились, помогите любой суммой.**
+
+I need your support. If my apps have been useful to you, any amount helps.<br>
+Am nevoie de sprijinul vostru. Dacă programele mele v-au fost de folos, orice sumă ajută.
+
+Принимаю USDT в сети TRON (TRC-20). Отправляйте только через эту сеть: перевод нельзя отменить.
+
+```
+THxgdxjkn5TATXSSLjK8nCC6neEKLjvKNB
+```
+
+QR-код адреса есть [на сайте](https://agressiveruiner.github.io/me/#support).
+
+## Программы
 
 <table>
 <tr><td><a href="https://github.com/AgressiveRuiner/clipcopilot"><img src="assets/clipcopilot.svg" width="230" alt="ClipCopilot"></a></td><td>Журнал буфера обмена по Win+V. Помнит 200 записей, ищет, исправляет раскладку и обменивается текстом с iPhone.</td></tr>
@@ -11,15 +30,5 @@
 <tr><td><a href="https://github.com/AgressiveRuiner/captive-auto"><img src="assets/captive-auto.svg" width="230" alt="captive-auto"></a></td><td>Сам проходит страницу входа в Wi-Fi гостиниц и кафе. Только в тех сетях, которые вы разрешили.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/nekodrop-bar"><img src="assets/nekodrop-bar.svg" width="230" alt="nekodrop-bar"></a></td><td>Кот на панели WinRust: открывает nekodrop, отправляет файлы и включает AirDrop на пять минут.</td></tr>
 </table>
-
-## Поддержать
-
-Принимаю **USDT** в сети **TRON (TRC-20)**. Отправляйте только через эту сеть: перевод нельзя отменить.
-
-```
-THxgdxjkn5TATXSSLjK8nCC6neEKLjvKNB
-```
-
-QR-код адреса есть [на сайте](https://agressiveruiner.github.io/me/#support).
 
 Нашли ошибку или не хватает функции? Напишите в разделе Issues нужного проекта.
