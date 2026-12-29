@@ -18,12 +18,13 @@ I={ # иконки 24x24, линия
 'captive-auto':'M3 9.500a13 13 0 0 1 18 0M6.300 13a8.300 8.300 0 0 1 11.400 0M9.500 16.500a3.700 3.700 0 0 1 5 0M12 19.800v.01',
 'nekodrop-bar':'M5 20V5l4 3.500h6L19 5v15zM9.500 13v1M14.500 13v1M11 16.500l1 .7 1-.7',
 'leveler':'M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4',
+'sharkpult':'M4.500 15v-2.500a7.500 7.500 0 0 1 15 0V15M4.500 14h3v5.500h-1.500a1.500 1.500 0 0 1-1.500-1.500zM19.500 14h-3v5.500h1.500a1.500 1.500 0 0 0 1.500-1.500z',
 'clay-panel':'M4 7h9M17 7h3M15 5v4M4 12h3M11 12h9M9 10v4M4 17h9M17 17h3M15 15v4',
 'winrust-clay':'M12 3.500s6.500 6.700 6.500 11a6.500 6.500 0 0 1-13 0c0-4.300 6.500-11 6.500-11zM12 17.500a3 3 0 0 0 3-3',
 'telegram-clay':'M20.500 4.500 3.500 11.500l5 2 2 6 3-4 4.500 3.500zM8.500 13.500l7-4.500'}
 P=[('clipcopilot','ClipCopilot',GH+'clipcopilot','Windows 11, Rust'),('textcopilot','TextCopilot',GH+'textcopilot','Windows 11, Rust'),
 ('dmx-master','DMX Master','https://agressiveruiner.github.io/',None),('captive-auto','captive-auto',GH+'captive-auto',None),
-('nekodrop-bar','nekodrop-bar',GH+'nekodrop-bar','Windows, Rust'),('leveler','Leveler',GH+'leveler','Windows 10/11, Rust'),('clay-panel','ClayPanel',GH+'clay-panel','Windows 11, Rust'),('winrust-clay',None,GH+'winrust-clay',None),('telegram-clay',None,GH+'telegram-clay',None)]
+('nekodrop-bar','nekodrop-bar',GH+'nekodrop-bar','Windows, Rust'),('leveler','Leveler',GH+'leveler','Windows 10/11, Rust'),('sharkpult','SharkPult',GH+'sharkpult','Windows 10/11, Rust'),('clay-panel','ClayPanel',GH+'clay-panel','Windows 11, Rust'),('winrust-clay',None,GH+'winrust-clay',None),('telegram-clay',None,GH+'telegram-clay',None)]
 name=lambda s,nm,i: nm or T['n-'+s][i]
 f=TTFont(FONT); o=subset.Options(); o.flavor='woff2'; o.layout_features=['kern','liga','mark','ccmp','locl']
 s=subset.Subsetter(o); s.populate(unicodes=[*range(0x20,0x7f),*range(0x410,0x450),0x401,0x451,0xab,0xbb,0xa0,0x102,0x103,0xc2,0xe2,0xce,0xee,0x218,0x219,0x21a,0x21b,0x2019]); s.subset(f); f.flavor='woff2'; f.save(f'{SITE}/onest.woff2')

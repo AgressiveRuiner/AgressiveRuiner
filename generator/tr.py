@@ -50,3 +50,6 @@ T.update({
 T.update({
 'clay-panel':('Тёмная панель управления для Windows: поиск по всем настройкам, свои страницы для мыши, клавиатуры, электропитания и Проводника.','A dark control panel for Windows: search across all settings, its own pages for mouse, keyboard, power and File Explorer.','Un panou de control întunecat pentru Windows: căutare în toate setările, pagini proprii pentru mouse, tastatură, alimentare și Explorer.'),
 })
+T.update({
+'sharkpult':('Управляет наушниками Razer BlackShark V3 Pro без Razer Synapse: баланс игры и чата, шумоподавление, эквалайзер, громкость каждой программы.','Controls the Razer BlackShark V3 Pro headset without Razer Synapse: game/chat balance, noise cancelling, equalizer, volume of every program.','Controlează căștile Razer BlackShark V3 Pro fără Razer Synapse: balans joc/chat, anularea zgomotului, egalizator, volumul fiecărui program.'),
+})
