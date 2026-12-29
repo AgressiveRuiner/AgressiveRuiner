@@ -30,6 +30,7 @@ QR-код адреса есть [на сайте](https://agressiveruiner.github
 <tr><td><a href="https://github.com/AgressiveRuiner/captive-auto"><img src="assets/captive-auto.svg" width="230" alt="captive-auto"></a></td><td>Сам проходит страницу входа в Wi-Fi гостиниц и кафе. Только в тех сетях, которые вы разрешили.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/nekodrop-bar"><img src="assets/nekodrop-bar.svg" width="230" alt="nekodrop-bar"></a></td><td>Кот на панели WinRust: открывает nekodrop, отправляет файлы и включает AirDrop на пять минут.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/leveler"><img src="assets/leveler.svg" width="230" alt="Leveler"></a></td><td>Держит ровную громкость: тихое делает громче, громкое тише. Один файл, без драйвера и прав администратора.</td></tr>
+<tr><td><a href="https://github.com/AgressiveRuiner/clay-panel"><img src="assets/clay-panel.svg" width="230" alt="ClayPanel"></a></td><td>Тёмная панель управления для Windows: поиск по всем настройкам, свои страницы для мыши, клавиатуры, электропитания и Проводника.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/winrust-clay"><img src="assets/winrust-clay.svg" width="230" alt="Глина"></a></td><td>Тёмная тема для WinRust: почти чёрный фон, серые панели, терракотовый акцент.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/telegram-clay"><img src="assets/telegram-clay.svg" width="230" alt="Глина TG"></a></td><td>Тёмная тема для Telegram на компьютере в тех же цветах, что и тема WinRust.</td></tr>
 </table>

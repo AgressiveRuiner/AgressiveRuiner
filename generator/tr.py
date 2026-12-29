@@ -47,3 +47,6 @@ T.update({
 T.update({
 'leveler':('Держит ровную громкость: тихое делает громче, громкое тише. Один файл, без драйвера и прав администратора.','Keeps the volume even: raises quiet sound and lowers loud sound. One file, no driver and no administrator rights.','Menține volumul constant: ridică sunetul slab și îl coboară pe cel puternic. Un singur fișier, fără driver și fără drepturi de administrator.'),
 })
+T.update({
+'clay-panel':('Тёмная панель управления для Windows: поиск по всем настройкам, свои страницы для мыши, клавиатуры, электропитания и Проводника.','A dark control panel for Windows: search across all settings, its own pages for mouse, keyboard, power and File Explorer.','Un panou de control întunecat pentru Windows: căutare în toate setările, pagini proprii pentru mouse, tastatură, alimentare și Explorer.'),
+})
