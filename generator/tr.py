@@ -32,8 +32,8 @@ T={
 'k-captive-auto':('Консоль, Rust','Command line, Rust','Linie de comandă, Rust'),
 }
 T.update({
-'winrust-clay':('Тёмная тема для WinRust: почти чёрный фон, серые панели, терракотовый акцент.','A dark theme for WinRust: near-black background, grey panels, terracotta accent.','O temă întunecată pentru WinRust: fundal aproape negru, panouri gri, accent teracotă.'),
-'k-winrust-clay':('Тема WinRust','WinRust theme','Temă WinRust'),
+'winrust-clay':('Загрузчик, который ставит на WinRust 0.9 и Windows мои доработки и тёмную тему и возвращает всё как было.','An installer that puts my improvements and a dark theme on WinRust 0.9 and Windows, and takes them back.','Un program care instalează îmbunătățirile mele și o temă întunecată pe WinRust 0.9 și Windows, apoi le poate anula.'),
+'k-winrust-clay':('Для WinRust 0.9','For WinRust 0.9','Pentru WinRust 0.9'),
 'n-winrust-clay':('Глина','Clay','Argilă'),
 'telegram-clay':('Тёмная тема для Telegram на компьютере в тех же цветах, что и тема WinRust.','A dark theme for Telegram on the desktop, in the same colours as the WinRust theme.','O temă întunecată pentru Telegram pe calculator, în aceleași culori ca tema WinRust.'),
 'k-telegram-clay':('Тема Telegram Desktop','Telegram Desktop theme','Temă Telegram Desktop'),

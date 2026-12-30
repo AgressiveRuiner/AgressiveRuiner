@@ -32,7 +32,7 @@ QR-код адреса есть [на сайте](https://agressiveruiner.github
 <tr><td><a href="https://github.com/AgressiveRuiner/leveler"><img src="assets/leveler.svg" width="230" alt="Leveler"></a></td><td>Держит ровную громкость: тихое делает громче, громкое тише. Один файл, без драйвера и прав администратора.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/sharkpult"><img src="assets/sharkpult.svg" width="230" alt="SharkPult"></a></td><td>Управляет наушниками Razer BlackShark V3 Pro без Razer Synapse: баланс игры и чата, шумоподавление, эквалайзер, громкость каждой программы.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/clay-panel"><img src="assets/clay-panel.svg" width="230" alt="ClayPanel"></a></td><td>Тёмная панель управления для Windows: поиск по всем настройкам, свои страницы для мыши, клавиатуры, электропитания и Проводника.</td></tr>
-<tr><td><a href="https://github.com/AgressiveRuiner/winrust-clay"><img src="assets/winrust-clay.svg" width="230" alt="Глина"></a></td><td>Тёмная тема для WinRust: почти чёрный фон, серые панели, терракотовый акцент.</td></tr>
+<tr><td><a href="https://github.com/AgressiveRuiner/winrust-clay"><img src="assets/winrust-clay.svg" width="230" alt="Глина"></a></td><td>Загрузчик, который ставит на WinRust 0.9 и Windows мои доработки и тёмную тему и возвращает всё как было.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/telegram-clay"><img src="assets/telegram-clay.svg" width="230" alt="Глина TG"></a></td><td>Тёмная тема для Telegram на компьютере в тех же цветах, что и тема WinRust.</td></tr>
 </table>
 

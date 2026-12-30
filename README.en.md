@@ -29,7 +29,7 @@ The QR code of the address is [on the website](https://agressiveruiner.github.io
 <tr><td><a href="https://github.com/AgressiveRuiner/leveler"><img src="assets/leveler.svg" width="230" alt="Leveler"></a></td><td>Keeps the volume even: raises quiet sound and lowers loud sound. One file, no driver and no administrator rights.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/sharkpult"><img src="assets/sharkpult.svg" width="230" alt="SharkPult"></a></td><td>Controls the Razer BlackShark V3 Pro headset without Razer Synapse: game/chat balance, noise cancelling, equalizer, volume of every program.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/clay-panel"><img src="assets/clay-panel.svg" width="230" alt="ClayPanel"></a></td><td>A dark control panel for Windows: search across all settings, its own pages for mouse, keyboard, power and File Explorer.</td></tr>
-<tr><td><a href="https://github.com/AgressiveRuiner/winrust-clay"><img src="assets/winrust-clay-en.svg" width="230" alt="Clay"></a></td><td>A dark theme for WinRust: near-black background, grey panels, terracotta accent.</td></tr>
+<tr><td><a href="https://github.com/AgressiveRuiner/winrust-clay"><img src="assets/winrust-clay-en.svg" width="230" alt="Clay"></a></td><td>An installer that puts my improvements and a dark theme on WinRust 0.9 and Windows, and takes them back.</td></tr>
 <tr><td><a href="https://github.com/AgressiveRuiner/telegram-clay"><img src="assets/telegram-clay-en.svg" width="230" alt="Clay TG"></a></td><td>A dark theme for Telegram on the desktop, in the same colours as the WinRust theme.</td></tr>
 </table>
 
